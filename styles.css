@@ -1,0 +1,303 @@
+.top {
+    height: 30px;
+    width: 30px;
+    position: fixed;
+	display: flex;
+    right: 10px;
+    bottom: 50px;
+    cursor: pointer;
+	z-index: 3;
+}
+
+.no-download {
+    appearance: none;
+    font-weight: bold;
+    color:red ;
+    font-size: xx-large;
+}
+
+.espace {
+    margin-left: 10px;
+}
+
+.footer-contenu{
+    display: flex;
+    width: 1200px;
+    margin: 0 auto;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 50px 0 100px;
+    box-sizing: border-box;
+    gap:50px;
+}
+
+footer {
+    background-color: rgb(167, 167, 167);
+    color:black;
+}
+
+ul {
+    list-style-type: none;
+    padding-left: 0;
+    margin-left: 0;
+  }
+  
+.footer-service li,
+.footer-contact li,
+.footer-sav li {
+    list-style-type: none;
+}
+
+.footer-service a {
+text-decoration: none;
+color: black
+}
+
+.footer-service a:hover {
+    text-decoration: underline;
+}
+
+.temperature-box {
+    background-color: #f3f3f3;
+    border-radius: 12px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 20px 20px;
+    width: fit-content;
+    font-family: sans-serif;
+    margin: 50px auto;
+    text-align: center;
+  }
+  
+  .temperature-label {
+    display: block;
+    font-size: 50px;
+    color: black;
+    margin-bottom: 8px;
+  }
+  
+  .temperature-value {
+    font-size: 69px;
+    font-weight: bold;
+    color: black;
+  }
+
+.carousel-inner img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+.top-label {
+    background-color: rgb(189, 0, 38);
+    color: white;
+    font-size: 30px;
+    padding: 15px;
+    margin: 0;
+}
+
+.form-box {
+    background-color: #f3f3f3;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    padding: 0 0 0;
+    width: 90%;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 50px auto;
+    overflow: hidden;
+}
+
+.input-label {
+    border-radius: 5px;
+    margin-left: 30px;
+    margin-right: 30px;
+}
+
+.input-label:focus {
+    border: 2px solid rgb(209, 0, 42);
+    outline:none;
+}
+
+.input-label:hover {
+   border: 2px solid rgb(209, 0, 42);
+    outline:none; 
+}
+
+.checkbox-label {
+    appearance: none;
+    background-color: #f3f3f3;
+    width: 20px;
+    height: 20px;
+    border-radius: 4px;
+    border: 2px solid black;
+    cursor: pointer;
+    position: relative;
+}
+
+.checkbox-label:hover {
+    border: 2px solid rgb(209, 0, 42);
+}
+
+.checkbox-label:checked {
+    background-color: #f3f3f3;
+    border-color: rgb(182, 0, 36);
+}
+
+.checkbox-label:checked::after {
+    content: "✔";
+    position:absolute;
+    top: -2px;
+    left: 3px;
+    font-size: 14px;
+}
+
+.create-label {
+    text-decoration: none;
+}
+
+.create-label:hover {
+    text-decoration: underline;
+}
+
+.button-label {
+    appearance: none;
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    background-color: rgb(236, 1, 48);
+    color: #f3f3f3;
+}
+
+.button-label:hover {
+    background-color: rgb(180, 1, 48);
+    transition: 0.3s;
+}
+
+.button-label-disable {
+    appearance: none;
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    background-color: rgb(180, 1, 48, 0.5);
+    color: #f3f3f3;
+}
+
+.cancel-button-label {
+    appearance: none;
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-size: 20px;
+}
+
+.cancel-button-label:hover {
+    background-color: rgb(236, 1, 48);
+    color :#f3f3f3;
+    transition: 0.3s;
+}
+
+.create-box {
+    background-color: rgb(236, 1, 48);
+    border-radius: 12px;
+    width: 200px;
+    font-family: sans-serif;
+    text-align: center;
+}
+
+.create-box a {
+    display: block;
+    width: 200px;
+    color: white;
+    text-decoration: none;
+}
+
+.create-box a:hover {
+    display: block;
+    width: 200px;
+    color: white;
+    text-decoration: none;
+}
+
+.create-box:hover {
+    background-color: rgb(180, 1, 48);
+    color :#f3f3f3;
+    transition: 0.3s;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"],
+input[type="submit"],
+input[type="reset"],
+input[type="date"] {
+    width: 90%;
+    max-width: 500px;
+    box-sizing: border-box;
+    padding: 10px;
+    margin-top: 10px;
+}
+
+.date-label {
+    padding: 10px 10px;
+    border-radius: 8px;
+    font-size: 20px;
+    cursor:pointer;
+}
+
+.date-label:focus {
+    cursor:pointer;
+    border: 2px solid rgb(209, 0, 42);
+}
+
+.date-box input {
+    display: block;
+    width: 200px;
+    color: black;
+}
+
+.date-box input:hover {
+    cursor :pointer;
+    display: block;
+    width: 200px;
+    border: 2px solid rgb(209, 0, 42);
+    color: black;
+}
+
+.select-label {
+  appearance: none;
+  padding: 10px;
+  font-size: 16px;
+  border-radius: 5px;
+  background-color: white;
+  color: black;
+  cursor: pointer;
+}
+
+.select-label:focus {
+  outline: none;
+  border: 2px solid rgb(209, 0, 42);
+  box-shadow: 0 0 5px rgba(0, 0, 0, 0.5);
+}
+
+@media screen and (max-width: 1300px) {
+
+    .footer-contenu {
+        width: 700px;
+        flex-wrap: wrap;
+    }
+
+    .espace {
+        width: 20%;
+        margin: 0 0;
+    }
+}
+
+@media screen and (max-width: 600px) {
+
+    .footer-contenu {
+        width: 320px;
+        flex-wrap: wrap;
+    }
+
+    .espace {
+        width: 300px;
+        margin: 30px 30px;
+    }
+}
